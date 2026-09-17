@@ -11,7 +11,7 @@ Offset loop by Y axis same as it already offsets by X axis, starting from active
 
 Current version
 -
-1.0.0.
+1.0.1.
 
 Blender version
 -
@@ -19,5 +19,8 @@ Blender version
 
 Version history
 -
+1.0.1
+- Fixed UI
+
 1.0.0
 - First release

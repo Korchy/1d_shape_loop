@@ -14,7 +14,7 @@ bl_info = {
     "name": "1D Shape Loop",
     "description": "Offset loop on Y axis by offset on X axis",
     "author": "Nikita Akimov, Paul Kotelevets",
-    "version": (1, 0, 0),
+    "version": (1, 0, 1),
     "blender": (2, 79, 0),
     "location": "View3D > Tool panel > 1D > Shape Loop",
     "doc_url": "https://github.com/Korchy/1d_shape_loop",
@@ -70,7 +70,8 @@ class ShapeLoop:
             icon='LOOPSEL'
         )
         op.direction = context.window_manager.shape_loop_1d_prop_direction
-        layout.prop(
+        row = layout.row()
+        row.prop(
             data=context.window_manager,
             property='shape_loop_1d_prop_direction',
             expand=True
